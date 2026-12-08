@@ -1,0 +1,99 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1966 >>
+stream
+BT
+/F1 18 Tf
+50 760 Td
+(Yash Soni) Tj
+/F1 11 Tf
+0 -20 Td
+(Full Stack Developer | AIML Engineering Student) Tj
+/F1 9.5 Tf
+0 -14 Td
+(Mumbai, India | Email: yash.soni.dev@example.com \(Editable\)) Tj
+0 -15 Td
+(GitHub: https://github.com/yashsoni-dev \(Editable\) | LinkedIn: https://linkedin.com/in/yashsoni-dev \(Editable\)) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(PROFILE SUMMARY) Tj
+0 -15 Td
+(BTech Artificial Intelligence and Machine Learning student at Thakur College of Engineering and Technology \(TCET\), Mumbai.) Tj
+0 -15 Td
+(Passionate about full-stack web engineering, AI-driven applications, and building scalable software systems.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(EXPERIENCE) Tj
+0 -15 Td
+(Thiranex EduTech LLP - Intern, Full Stack Development \(Remote / Project-Based\)) Tj
+0 -15 Td
+(03 December 2026 - 02 January 2027) Tj
+0 -15 Td
+(- Engineered a production-ready personal portfolio using React.js, Vite, Node.js, Express.js, and MongoDB.) Tj
+0 -15 Td
+(- Designed RESTful APIs with Mongoose schemas, input validation, and centralized error handling.) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(EDUCATION) Tj
+0 -15 Td
+(BTech - Artificial Intelligence and Machine Learning) Tj
+0 -15 Td
+(Thakur College of Engineering and Technology \(TCET\), Mumbai) Tj
+0 -15 Td
+(Academic Dates & CGPA: [Editable in resume / portfolioData.js]) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(TECHNICAL SKILLS) Tj
+0 -15 Td
+(Programming: Python, Java, C) Tj
+0 -15 Td
+(Frontend: HTML, CSS, JavaScript, React.js) Tj
+0 -15 Td
+(Backend: Node.js, Express.js) Tj
+0 -15 Td
+(Databases: MySQL, MongoDB) Tj
+0 -15 Td
+(Tools: Git, GitHub, Power BI) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(PROJECTS) Tj
+0 -15 Td
+(1. AI Travel Itinerary Planner - AI-powered personalized travel planning web application.) Tj
+0 -15 Td
+(2. Hospital FCFS Scheduler - First-Come-First-Serve hospital queue and appointment scheduling system.) Tj
+0 -15 Td
+(3. Personal Portfolio Website - Full-stack MERN portfolio with dynamic project loading and contact API.) Tj
+0 -15 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002259 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2329
+%%EOF

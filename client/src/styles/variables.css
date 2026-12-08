@@ -1,0 +1,58 @@
+:root {
+  /* Core Palette - Black / Deep Navy & Electric Blue */
+  --bg-primary: #050814;
+  --bg-secondary: #090f20;
+  --bg-elevated: #0e172e;
+  --bg-card: rgba(13, 21, 42, 0.72);
+  --bg-card-hover: rgba(17, 28, 56, 0.9);
+  --bg-glass: rgba(7, 12, 27, 0.8);
+
+  /* Electric Blue Accents */
+  --accent-cyan: #00d4ff;
+  --accent-blue: #3b82f6;
+  --accent-indigo: #2563eb;
+  --accent-glow: rgba(0, 212, 255, 0.22);
+  --accent-blue-glow: rgba(59, 130, 246, 0.28);
+
+  /* Text Hierarchy */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+
+  /* Semantic Colors */
+  --success: #10b981;
+  --success-bg: rgba(16, 185, 129, 0.12);
+  --error: #f43f5e;
+  --error-bg: rgba(244, 63, 94, 0.12);
+  --warning: #f59e0b;
+
+  /* Borders */
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-accent: rgba(0, 212, 255, 0.35);
+  --border-strong: rgba(59, 130, 246, 0.5);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 12px 32px rgba(2, 6, 23, 0.55);
+  --shadow-glow: 0 0 32px rgba(0, 212, 255, 0.14);
+  --shadow-btn: 0 10px 26px rgba(37, 99, 235, 0.35);
+
+  /* Layout */
+  --container-max: 1180px;
+  --nav-height: 76px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
